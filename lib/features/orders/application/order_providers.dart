@@ -5,6 +5,7 @@ import '../../../data/models/order_input.dart';
 import '../../../data/repositories/order_repository.dart';
 import '../../../shared/providers/database_provider.dart';
 import '../../dashboard/application/dashboard_providers.dart';
+import '../../reports/application/report_providers.dart';
 import '../../wallet/application/wallet_providers.dart';
 
 final orderRepositoryProvider = Provider<OrderRepository>(
@@ -32,12 +33,14 @@ class OrderController {
     }
     _ref.invalidate(todaySummaryProvider);
     invalidateWalletData(_ref);
+    _ref.invalidate(reportProvider);
   }
 
   Future<void> delete(String id) async {
     await _repo.delete(id);
     _ref.invalidate(todaySummaryProvider);
     invalidateWalletData(_ref);
+    _ref.invalidate(reportProvider);
   }
 }
 
