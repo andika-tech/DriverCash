@@ -156,20 +156,26 @@ The suite covers financial calculations, wallet posting rules, repositories (inc
 
 ## Roadmap
 
+### Completed
+
 - [x] Project setup, navigation, and Material 3 theme
 - [x] Local database (Drift + SQLite)
-- [x] Order and expense management
+- [x] Order management
+- [x] Expense management
 - [x] Dashboard and financial calculations
 - [x] Wallet tracking and reconciliation
 - [x] Daily, weekly, monthly, and custom reports with charts
 - [x] Backup and restore (JSON)
-- [ ] On-device testing and UI refinement
+- [x] On-device testing and UI refinement
 - [x] Release APK distribution
+
+### Planned
+
 - [ ] Configurable automatic commission rules
+- [ ] Screenshot-assisted order entry (on-device OCR, user-confirmed)
 - [ ] CSV / PDF report export
 - [ ] Optional cloud backup
 - [ ] Daily income targets and fuel-efficiency tracking
-
 ## Known Limitations
 
 - Android only. The UI is in Indonesian.
