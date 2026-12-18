@@ -30,6 +30,10 @@ Customer payments, wallet balances, and physical cash are easy to confuse with p
 |:---:|:---:|:---:|:---:|
 | ![Dashboard](docs/screenshots/dashboard.png) | ![Orders](docs/screenshots/orders.png) | ![Wallet](docs/screenshots/wallet.png) | ![Reports](docs/screenshots/reports.png) |
 
+## Download
+
+Get the latest Android APK from the [Releases page](https://github.com/andika-tech/DriverCash/releases/latest).
+Open it on your phone and allow "Install unknown apps" if prompted. Data stays on your device.
 ## Features
 
 **Orders**
@@ -160,7 +164,7 @@ The suite covers financial calculations, wallet posting rules, repositories (inc
 - [x] Daily, weekly, monthly, and custom reports with charts
 - [x] Backup and restore (JSON)
 - [ ] On-device testing and UI refinement
-- [ ] Release APK distribution
+- [x] Release APK distribution
 - [ ] Configurable automatic commission rules
 - [ ] CSV / PDF report export
 - [ ] Optional cloud backup
